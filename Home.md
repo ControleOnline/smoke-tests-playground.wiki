@@ -26,16 +26,39 @@
 
 Home base da wiki tecnica do submodulo `smoke-tests-playground`.
 
+Bundle Symfony que expõe smoke tests (Playwright e correlatos) como **API JSON** (`GET /tests`), sem UI HTML. Agrega reports locais e remotos em um índice com status, progresso, tipos, suites, testes, artifacts e metadados de flowchart do admin.
+
 ## Acesso rapido
 
 | Destino | Link |
 | --- | --- |
 | Repositorio | https://github.com/ControleOnline/smoke-tests-playground |
-| Wiki principal | https://github.com/ControleOnline/api-community/wiki |
-| Wiki complementar | https://github.com/ControleOnline/app-community/wiki |
+| Wiki principal (API) | https://github.com/ControleOnline/api-community/wiki |
+| Wiki complementar (App) | https://github.com/ControleOnline/app-community/wiki |
 | Documentação para clientes | https://ajuda.controleonline.com/ |
 | read.me | https://read.me/ |
 | Linkra | https://linkra.co/ |
+
+## Categorias
+
+### Contratos e índice JSON
+
+| Página | Descrição |
+| --- | --- |
+| [Playground JSON: flowchartIds e links do admin](Playground-JSON-flowchartIds-e-links-admin) | Contrato `flowchartIds` / `flowchartLinks` / `flowKey`, agrupamento `flowcharts[]` no índice, regra de não inventar vínculo |
+
+### Instalação e operação
+
+| Página | Descrição |
+| --- | --- |
+| [Instalacao](Instalacao) | Instalação do módulo no contexto `api-community` |
+
+### Referências
+
+| Página | Descrição |
+| --- | --- |
+| [README](README) | README migrado do repositório (rotas, env, contrato base do índice) |
+| [Template de submódulo](Template-Home-Submodulo) | Template institucional de Home |
 
 ## Padrão
 
@@ -49,6 +72,4 @@ Home base da wiki tecnica do submodulo `smoke-tests-playground`.
 
 Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de detalhe funcional, a documentacao continua nesta wiki e nao no AGENTS.md.
 
-## README migrado do repositorio
-
-- [README](README)
+Programa de produto relacionado (smokes E2E do fluxo Venda/produção): [app-community#601](https://github.com/ControleOnline/app-community/issues/601) · [admin flowchart 1](https://admin.controleonline.com/admin/flowcharts/1).
